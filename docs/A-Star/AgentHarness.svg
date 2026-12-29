@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>
+  <linearGradient id="sky" x1="55%" y1="0%" x2="88%" y2="100%">
+    <stop stop-color="#7957e9"/><stop offset=".46" stop-color="#337df8"/><stop offset="1" stop-color="#087af4"/>
+  </linearGradient>
+  <radialGradient id="aqua" cx="45%" cy="74%" r="45%">
+    <stop stop-color="#0eb8df"/><stop offset="1" stop-color="#0eb8df" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="grass" cx="18%" cy="100%" r="55%">
+    <stop stop-color="#09aa58"/><stop offset=".44" stop-color="#0baf6b"/><stop offset="1" stop-color="#0baf88" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="coral" cx="23%" cy="0%" r="62%">
+    <stop stop-color="#ff432f"/><stop offset=".42" stop-color="#fa4752"/><stop offset=".76" stop-color="#fa5376" stop-opacity=".49"/><stop offset="1" stop-color="#ea5a94" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sun" cx="0%" cy="46%" r="43%">
+    <stop stop-color="#ffcf05"/><stop offset=".35" stop-color="#ffb500"/><stop offset=".66" stop-color="#ffad30" stop-opacity=".6"/><stop offset="1" stop-color="#ffc749" stop-opacity="0"/>
+  </radialGradient>
+</defs><rect width="256" height="256" rx="52" fill="url(#sky)"/><rect width="256" height="256" rx="52" fill="url(#aqua)"/><rect width="256" height="256" rx="52" fill="url(#grass)"/><rect width="256" height="256" rx="52" fill="url(#coral)"/><rect width="256" height="256" rx="52" fill="url(#sun)"/><g transform="translate(14 14) scale(0.890625)"><g fill="#ffffff">
+  <path d="M15 224 L110 32 H146 L241 224 H203 L128 68 L53 224 Z"/>
+  <path transform="translate(128 156) scale(1)" d="M0 -34 C6 -7 7 -6 32 0 C7 6 6 7 0 34 C-6 7 -7 6 -32 0 C-7 -6 -6 -7 0 -34Z"/>
+</g></g></svg>
